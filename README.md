@@ -1,4 +1,4 @@
-# realtime-aqi-forecaster# Real-Time Air Quality & 3-Hour PM2.5 Risk Forecaster
+# Real-Time Air Quality & 3-Hour PM2.5 Risk Forecaster
 
 An end-to-end machine learning pipeline that ingests hourly air quality data from the **Open-Meteo API**, engineers time-lagged and rolling window features, and forecasts whether **PM2.5 will exceed 60 µg/m³ 3 hours ahead**.
 
